@@ -1,0 +1,16 @@
+<resources>
+
+    <string name="app_name">TSDMH_7S22_252_FCAE_P2P</string>
+    <string name="titulo_proyecto">Proyecto Colores</string>
+    <string name="label_color">Color:</string>
+    <string name="boton_aplicar">Aplicar color</string>
+    <string name="boton_agregar">Agregar color</string>
+    <string name="titulo_agregar">Agregar color</string>
+    <string name="label_nombre_color">Nombre del color:</string>
+    <string name="hint_nombre_color">Ejemplo: Naranja</string>
+    <string name="label_hex_color">Valor hexadecimal:</string>
+    <string name="hint_hex_color">#FFA500</string>
+    <string name="boton_guardar_color">Agregar</string>
+    <string name="boton_cancelar">Cancelar</string>
+    <string name="msg_campos_vacios">Completa todos los campos</string>
+</resources>
